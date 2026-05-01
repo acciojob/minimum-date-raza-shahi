@@ -1,5 +1,12 @@
 function minDate(dates) {
   //write you code here
+	let minDate = dates[0];
+	for(let i=0;i<dates.length;i++){
+		if(dates[i]<minDate){
+			minDate = dates[i];
+		}
+	}
+	return minDate;
 }
 
 // Do not change the code
